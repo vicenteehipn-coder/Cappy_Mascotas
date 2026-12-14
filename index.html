@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cappy Mascotas | Todo para tu mejor amigo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="home">
+
+  <!-- Barra superior -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo">
+        <span class="logo-badge">🐾</span>
+        <span class="logo-text">Cappy <span>Mascotas</span></span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#explorar">Explorar</a>
+        <a href="#interesarte">Recomendados</a>
+        <a href="catalogo.html">Catálogo Completo</a>
+        <a href="paquetes.html">Paquetes</a>
+        <a href="promociones.html">Promociones</a>
+        <a href="impresion.html">Impresión 3D</a>
+        <a href="#comunidad">Opiniones</a>
+      </nav>
+
+      <button class="cart-btn" id="openCartBtn" aria-label="Abrir carrito">
+        <span>🛍️ Pedido</span>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero interactivo -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="pill-tag">✨ Entrega rápida cerca de Metro San Cosme (CDMX)</span>
+        <h1>Todo lo que tu mascota ama, directo hasta tu puerta.</h1>
+        <p>
+          Higiene, antipulgas, limpieza, platos, correas, juguetes, paquetes especiales, promociones e impresión 3D personalizada.
+        </p>
+        <div class="hero-actions">
+          <a href="paquetes.html" class="btn-primary">Ver paquetes especiales</a>
+          <a href="catalogo.html" class="btn-secondary">Ir al catálogo completo</a>
+        </div>
+      </div>
+
+      <!-- Mascota interactiva central -->
+      <div class="hero-pet-card">
+        <div class="pet-stage" id="petStage" title="¡Haz clic para acariciar a Cappy!">
+          <div class="pet-speech" id="petSpeech">¡Hola vecino! Hazme clic 🐶</div>
+          <div class="pet-avatar" id="petAvatar">
+            <div class="ear left"></div>
+            <div class="ear right"></div>
+            <div class="face">
+              <div class="eye left"><div class="pupil"></div></div>
+              <div class="eye right"><div class="pupil"></div></div>
+              <div class="nose"></div>
+              <div class="mouth"></div>
+              <div class="blush left"></div>
+              <div class="blush right"></div>
+            </div>
+          </div>
+          <div class="pet-shadow"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN EXPLORAR -->
+  <section class="explore-section" id="explorar">
+    <div class="container">
+      <div class="section-header">
+        <h2>Explorar</h2>
+        <p>Pasa el cursor o mantén presionado para ver de qué trata cada espacio</p>
+      </div>
+
+      <div class="explore-grid">
+        <a href="paquetes.html" class="explore-card" data-accent="packages">
+          <div class="explore-normal">
+            <div class="explore-visual">🎁</div>
+            <h3>Paquetes especiales</h3>
+            <span class="explore-hint">Toca o pasa el cursor</span>
+          </div>
+          <div class="explore-hover">
+            <div class="explore-hover-icon">✨</div>
+            <h3>Paquetes especiales</h3>
+            <p>Diferentes paquetes para diferentes ocasiones a precios especiales</p>
+            <span class="explore-go">Ir a Paquetes →</span>
+          </div>
+        </a>
+
+        <a href="catalogo.html" class="explore-card" data-accent="catalog">
+          <div class="explore-normal">
+            <div class="explore-visual">🛒</div>
+            <h3>Catálogo completo</h3>
+            <span class="explore-hint">Toca o pasa el cursor</span>
+          </div>
+          <div class="explore-hover">
+            <div class="explore-hover-icon">🐾</div>
+            <h3>Catálogo completo</h3>
+            <p>Navega entre diferentes productos y arma tu carrito</p>
+            <span class="explore-go">Abrir Catálogo Completo →</span>
+          </div>
+        </a>
+
+        <a href="promociones.html" class="explore-card" data-accent="custom3d">
+          <div class="explore-normal">
+            <div class="explore-visual">🏷️</div>
+            <h3>Promociones</h3>
+            <span class="explore-hint">Toca o pasa el cursor</span>
+          </div>
+          <div class="explore-hover">
+            <div class="explore-hover-icon">🔥</div>
+            <h3>Promociones</h3>
+            <p>Artículos dañados a precio especial y productos menos vendidos rebajados</p>
+            <span class="explore-go">Ver Promociones →</span>
+          </div>
+        </a>
+
+        <a href="impresion.html" class="explore-card" data-accent="print3d">
+          <div class="explore-normal">
+            <div class="explore-visual">🖨️</div>
+            <h3>Impresión 3D</h3>
+            <span class="explore-hint">Toca o pasa el cursor</span>
+          </div>
+          <div class="explore-hover">
+            <div class="explore-hover-icon">🐾</div>
+            <h3>Impresión 3D</h3>
+            <p>Conserva el recuerdo de tu mascota a partir de una imagen y ve piezas 3D</p>
+            <span class="explore-go">Ir a Impresión 3D →</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ESTO PODRÍA INTERESARTE (Top 12 más solicitados) -->
+  <section class="catalog-section" id="interesarte">
+    <div class="container">
+      <div class="section-header">
+        <h2>Esto Podría Interesarte</h2>
+        <p id="catalogCounter">Los 12 artículos más solicitados — Haz clic en cualquiera para ver detalles</p>
+      </div>
+
+      <div class="products-grid" id="productsGrid"></div>
+
+      <div class="catalog-cta-center">
+        <a href="catalogo.html" class="btn-primary">Ver todo el catálogo completo →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Zona de entrega con Google Maps y radio de 1.2 km desde Metro San Cosme -->
+  <section class="delivery-banner" id="entregas">
+    <div class="container delivery-zone-card">
+      <div class="delivery-zone-grid">
+        <div>
+          <span class="delivery-pill">📍 Base: Metro San Cosme (Línea Azul, CDMX)</span>
+          <h3>Entregas a domicilio · Radio sin costo de 1.2 km</h3>
+          <p class="delivery-lead">
+            Hacemos entregas a domicilio <strong>sin costo</strong> dentro de un <strong>radio de 1.2 km</strong> a partir del <strong>Metro San Cosme</strong> (Línea Azul, CDMX). Fuera de ese radio de 1.2 km aplica un costo extra de <strong>$15.00 MXN</strong>.
+          </p>
+
+          <div class="zone-checker">
+            <label for="distanceKmInput">Distancia aproximada desde Metro San Cosme (km):</label>
+            <div class="zone-checker-row">
+              <input
+                type="number"
+                id="distanceKmInput"
+                class="zone-input"
+                min="0"
+                max="30"
+                step="0.1"
+                placeholder="Ej. 0.9 o 1.8"
+              />
+              <button type="button" class="zone-check-btn" id="checkZoneBtn">
+                Verificar zona
+              </button>
+            </div>
+            <p class="zone-status" id="zoneStatusText">
+              Radio gratis: hasta 1.2 km desde Metro San Cosme · Fuera del radio: +$15.00 MXN.
+            </p>
+          </div>
+        </div>
+
+        <div class="map-frame-box">
+          <iframe
+            id="deliveryMapIframe"
+            title="Mapa Metro San Cosme CDMX y radio de 1.2 km"
+            src="https://www.google.com/maps?q=19.4417,-99.1611&z=15&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+          <div class="map-radius-overlay" id="mapRadiusOverlay" aria-hidden="true">
+            <div class="map-radius-circle"></div>
+            <span class="map-radius-label">📍 Metro San Cosme · Radio 1.2 km</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="comoFunciona" class="como-funciona-banner" aria-label="Cómo funciona Cappy Mascotas">
+    <div class="como-funciona-header">
+      <h2>¿Cómo funciona Cappy Mascotas?</h2>
+      <p>Compra fácil, precios claros y entrega local cerca de Metro San Cosme.</p>
+    </div>
+    <div class="como-funciona-grid">
+      <article class="como-funciona-card">
+        <h3>💰 Precios</h3>
+        <p>
+          Todos los precios están en pesos mexicanos (MXN). Los artículos con rebaja aparecen en
+          <strong>Descuentos</strong> con su precio anterior tachado y el precio actual.
+        </p>
+      </article>
+      <article class="como-funciona-card">
+        <h3>📲 Pedir por WhatsApp</h3>
+        <p>
+          Selecciona tus productos o paquetes, ajusta las cantidades en el carrito y presiona
+          <strong>Enviar pedido por WhatsApp</strong> para confirmar disponibilidad y entrega.
+        </p>
+      </article>
+      <article class="como-funciona-card">
+        <h3>📍 Zona de reparto</h3>
+        <p>
+          Entrega <strong>gratis hasta 1.2 km</strong> desde <strong>Metro San Cosme</strong>. Fuera de ese
+          radio: <strong>Costo extra por entrega dependiendo la zona</strong>.
+        </p>
+      </article>
+    </div>
+  </section>
+
+
+  <!-- SECCIÓN OPINIONES / COMENTARIOS Y SUGERENCIAS DE PRODUCTOS -->
+  <section class="community-section" id="comunidad">
+    <div class="container">
+      <div class="section-header">
+        <h2>Tu Opinión Cuenta</h2>
+        <p>Cuéntanos cómo le fue a tu mascota o pídenos algún producto que te gustaría ver en la tienda</p>
+      </div>
+
+      <div class="community-grid">
+        <!-- Columna 1: Comentarios y opiniones -->
+        <div class="community-box">
+          <div class="community-box-header">
+            <h3>💬 Opiniones y comentarios</h3>
+            <p>Comparte tu experiencia con nuestros productos, paquetes o recuerdos en 3D.</p>
+          </div>
+
+          <form class="community-form" id="reviewForm">
+            <div class="community-form-row">
+              <input
+                type="text"
+                id="reviewName"
+                class="community-input"
+                placeholder="Tu nombre (ej. Sofía G.)"
+                required
+              />
+              <input
+                type="text"
+                id="reviewPet"
+                class="community-input"
+                placeholder="Tu mascota (ej. Rocky · Pug)"
+              />
+            </div>
+
+            <div class="star-picker" id="starPicker" aria-label="Calificación">
+              <span>Calificación:</span>
+              <button type="button" class="star-btn active" data-star="1">★</button>
+              <button type="button" class="star-btn active" data-star="2">★</button>
+              <button type="button" class="star-btn active" data-star="3">★</button>
+              <button type="button" class="star-btn active" data-star="4">★</button>
+              <button type="button" class="star-btn active" data-star="5">★</button>
+            </div>
+
+            <textarea
+              id="reviewComment"
+              class="community-textarea"
+              placeholder="Escribe aquí tu comentario u opinión..."
+              required
+            ></textarea>
+
+            <button type="submit" class="btn-primary" style="border:none;cursor:pointer;">
+              Publicar opinión 🐾
+            </button>
+          </form>
+
+          <div class="reviews-list" id="reviewsList"></div>
+        </div>
+
+        <!-- Columna 2: Sugerencias de productos fuera de stock o nuevos -->
+        <div class="community-box">
+          <div class="community-box-header">
+            <h3>💡 Sugerencias de productos</h3>
+            <p>¿No encontraste algo en stock o buscas un artículo especial? Anótalo aquí y lo conseguimos.</p>
+          </div>
+
+          <form class="community-form" id="suggestionForm">
+            <input
+              type="text"
+              id="suggestionName"
+              class="community-input"
+              placeholder="Tu nombre (opcional)"
+            />
+            <input
+              type="text"
+              id="suggestionProduct"
+              class="community-input"
+              placeholder="¿Qué producto buscas? (ej. Pechera talla G, croquetas...)"
+              required
+            />
+            <textarea
+              id="suggestionDetail"
+              class="community-textarea"
+              placeholder="Detalles extra: marca, tamaño, color o si se agotó en el catálogo..."
+            ></textarea>
+
+            <div class="suggestion-actions">
+              <button type="submit" class="btn-primary" style="border:none;cursor:pointer;flex:1;">
+                Guardar sugerencia 📝
+              </button>
+              <button type="button" class="btn-outline-wa" id="sendSuggestionWaBtn">
+                Enviar por WhatsApp 💬
+              </button>
+            </div>
+          </form>
+
+          <div class="suggestions-list" id="suggestionsList"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dedicatoria a Scrappy y Kayla -->
+  <section class="tribute-section" id="dedicatoria">
+    <div class="container">
+      <div class="tribute-card">
+        <span class="tribute-badge">🐾 Siempre en nuestro corazón</span>
+        <h2>En dedicatoria a Scrappy y a Kayla</h2>
+        <p class="tribute-text">
+          Por haber sido dos compañeros inolvidables por tanto tiempo. Este proyecto nace del amor que nos enseñaron y que hoy compartimos para cuidar a otras mascotas.
+        </p>
+
+        <div class="tribute-gallery">
+          <figure class="tribute-photo-card">
+            <div class="tribute-photo-frame">
+              <img src="img/scrappy.jpg" alt="Foto de Scrappy" />
+            </div>
+            <figcaption>
+              <strong>Scrappy</strong>
+              <span>Un ser de luz fiel e incondicional. En donde sea que estés, esto es para ti mi mejor amigo.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="tribute-photo-card">
+            <div class="tribute-photo-frame">
+              <img src="img/kayla.jpg" alt="Foto de Kayla" />
+            </div>
+            <figcaption>
+              <strong>Kayla</strong>
+              <span>Compañera inseparable y parte de nuestra historia</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal estilo Amazon -->
+  <div class="product-modal" id="productModal" aria-hidden="true">
+    <div class="product-modal-card" id="productModalBody"></div>
+  </div>
+
+  <!-- Drawer del Carrito -->
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3>Tu Pedido 🐾</h3>
+      <button class="close-cart" id="closeCartBtn">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <p class="empty-msg">Aún no agregas productos. ¡Explora la tienda!</p>
+    </div>
+    <div class="cart-footer">
+      <div style="margin-bottom:12px;">
+        <label for="whatsappContactSelect" style="display:block;font-size:0.8rem;font-weight:700;color:#5E6A78;margin-bottom:4px;">
+          Enviar pedido por WhatsApp a:
+        </label>
+        <select id="whatsappContactSelect" class="print3d-input" style="padding:8px 10px;font-size:0.86rem;">
+          <option value="principal">Contacto principal (55 6742 0950)</option>
+          <option value="secundario">Contacto secundario / Pareja (55 3211 2036)</option>
+        </select>
+      </div>
+      <div class="cart-total">
+        <span>Total estimado:</span>
+        <strong id="cartTotal">$0.00 MXN</strong>
+      </div>
+      <button class="btn-whatsapp" id="sendWhatsappBtn">
+        Enviar pedido por WhatsApp 💬
+      </button>
+    </div>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Cappy Mascotas — Hecho con cariño para tus mejores amigos.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paquetes Especiales | Cappy Mascotas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="paquetes">
+
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo">
+        <span class="logo-badge">🐾</span>
+        <span class="logo-text">Cappy <span>Mascotas</span></span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="index.html#explorar">Explorar</a>
+        <a href="index.html#interesarte">Recomendados</a>
+        <a href="catalogo.html">Catálogo Completo</a>
+        <a href="paquetes.html" class="active-link">Paquetes</a>
+      </nav>
+
+      <button class="cart-btn" id="openCartBtn" aria-label="Abrir carrito">
+        <span>🛍️ Pedido</span>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <section class="catalog-section full-catalog-page" id="paquetes-especiales">
+    <div class="container">
+      <div class="back-row">
+        <a href="index.html" class="btn-secondary">← Volver al inicio</a>
+      </div>
+
+      <div class="section-header">
+        <h1>Paquetes Especiales</h1>
+        <p id="packagesCounter">5 combos armados para distintas necesidades — Haz clic en cualquiera para ver qué incluye</p>
+      </div>
+
+      <div class="products-grid" id="packagesGrid">
+        <!-- Renderizado por main.js usando la clase Paquete -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal estilo Amazon (Detalle de paquete con productos incluidos + botón agregar con descuento) -->
+  <div class="product-modal" id="productModal" aria-hidden="true">
+    <div class="product-modal-card" id="productModalBody"></div>
+  </div>
+
+  <!-- Drawer del Carrito -->
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3>Tu Pedido 🐾</h3>
+      <button class="close-cart" id="closeCartBtn">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <p class="empty-msg">Aún no agregas productos. ¡Explora los paquetes!</p>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total estimado:</span>
+        <strong id="cartTotal">$0.00 MXN</strong>
+      </div>
+      <button class="btn-whatsapp" id="sendWhatsappBtn">
+        Enviar pedido por WhatsApp 💬
+      </button>
+    </div>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Cappy Mascotas — Hecho con cariño para tus mejores amigos.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

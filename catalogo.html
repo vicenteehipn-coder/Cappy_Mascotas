@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catálogo Completo | Cappy Mascotas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="catalogo">
+
+  <!-- Barra superior -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo">
+        <span class="logo-badge">🐾</span>
+        <span class="logo-text">Cappy <span>Mascotas</span></span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="index.html#explorar">Explorar</a>
+        <a href="index.html#interesarte">Recomendados</a>
+        <a href="catalogo.html" class="active-link">Catálogo Completo</a>
+        <a href="index.html#entregas">Entregas</a>
+      </nav>
+
+      <button class="cart-btn" id="openCartBtn" aria-label="Abrir carrito">
+        <span>🛍️ Pedido</span>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <section class="catalog-section full-catalog-page" id="catalogo-completo">
+    <div class="container">
+      <div class="back-row">
+        <a href="index.html" class="btn-secondary">← Volver al inicio</a>
+      </div>
+
+      <div class="section-header">
+        <h1>Catálogo Completo</h1>
+        <p id="catalogCounter">Cargando inventario disponible...</p>
+      </div>
+
+      <!-- Panel fácil para tu mamá: registrar ventas, agregar o quitar productos -->
+      <div id="gestorTiendaPanel"></div>
+
+      <div class="filter-bar" id="filterBar">
+        <button class="filter-btn active" data-filter="todos">Todos los productos 🐾</button>
+        <button class="filter-btn" data-filter="higiene">Higiene 🧼</button>
+        <button class="filter-btn" data-filter="accesorios">Accesorios 🥣</button>
+        <button class="filter-btn" data-filter="juguetes">Juguetes 🎾</button>
+        <button class="filter-btn" data-filter="aditamentos">Aditamentos 🧥</button>
+        <button class="filter-btn" data-filter="alimento">Alimento 🦴</button>
+        <button class="filter-btn" data-filter="descanso">Descanso 🛏️</button>
+        <button class="filter-btn" data-filter="ultimas-piezas">¡Últimas piezas! 🔥</button>
+      </div>
+
+      <div class="products-grid" id="productsGrid">
+        <!-- Renderizado por Catalogo.js (Catálogo completo) -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal estilo Amazon (Detalle + Hasta 6 relacionados) -->
+  <div class="product-modal" id="productModal" aria-hidden="true">
+    <div class="product-modal-card" id="productModalBody">
+      <!-- Se llena dinámicamente desde ModalProducto.js -->
+    </div>
+  </div>
+
+  <!-- Drawer del Carrito -->
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3>Tu Pedido 🐾</h3>
+      <button class="close-cart" id="closeCartBtn">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <p class="empty-msg">Aún no agregas productos. ¡Explora el catálogo!</p>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total estimado:</span>
+        <strong id="cartTotal">$0.00 MXN</strong>
+      </div>
+      <button class="btn-whatsapp" id="sendWhatsappBtn">
+        Enviar pedido por WhatsApp 💬
+      </button>
+    </div>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Cappy Mascotas — Hecho con cariño para tus mejores amigos.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

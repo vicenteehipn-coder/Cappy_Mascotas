@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Impresión 3D | Cappy Mascotas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="impresion">
+
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo">
+        <span class="logo-badge">🐾</span>
+        <span class="logo-text">Cappy <span>Mascotas</span></span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="index.html#explorar">Explorar</a>
+        <a href="index.html#interesarte">Recomendados</a>
+        <a href="catalogo.html">Catálogo Completo</a>
+        <a href="paquetes.html">Paquetes</a>
+        <a href="promociones.html">Promociones</a>
+        <a href="impresion.html" class="active-link">Impresión 3D</a>
+      </nav>
+
+      <button class="cart-btn" id="openCartBtn" aria-label="Abrir carrito">
+        <span>🛍️ Pedido</span>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <section class="catalog-section full-catalog-page" id="impresion-3d">
+    <div class="container">
+      <div class="back-row">
+        <a href="index.html" class="btn-secondary">← Volver al inicio</a>
+      </div>
+
+      <!-- Descripción principal: mantener el recuerdo transformando una imagen en impresión 3D -->
+      <div class="print3d-hero-banner">
+        <div class="print3d-hero-top">
+          <div>
+            <span class="pill-tag">🖨️ Recuerdos que perduran en 3D</span>
+            <h2>Mantén vivo el recuerdo de tu mascota transformando una imagen en una impresión 3D</h2>
+            <p>
+              Ya sea para inmortalizar a ese compañero especial, hacer un regalo con significado o tener una pieza única de tu perro en casa, convertimos una imagen de referencia en un recuerdo físico impreso en 3D.
+            </p>
+            <p style="margin-bottom:0;">
+              Más abajo encontrarás todas nuestras opciones disponibles —incluyendo recuerdo desde imagen, llaveros, plaquitas, marcos, cucharas dosificadoras, portabolsas, bases para plato y figuras— cada una con su tamaño y precio.
+            </p>
+          </div>
+
+          <div class="print3d-custom-box">
+            <label for="petMemoryNote">Cuéntanos sobre la imagen o idea de tu perro:</label>
+            <input
+              type="text"
+              id="petMemoryNote"
+              class="print3d-input"
+              placeholder="Ej. Foto de perfil de mi perro, color café, nombre Toby..."
+            />
+            <button type="button" class="btn-primary" id="addCustom3dBtn">
+              Agregar recuerdo desde imagen (Chico · $95)
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-header">
+        <h1>Opciones de Impresión 3D para Perros</h1>
+        <p id="catalogCounter">Haz clic en cualquier opción para ver detalles, tamaño y agregar al carrito</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar">
+        <button class="filter-btn active" data-filter="todos">Todas las opciones 🖨️</button>
+        <button class="filter-btn" data-filter="recuerdo-imagen">Desde imagen 📸</button>
+        <button class="filter-btn" data-filter="llaveros-plaquitas">Llaveros y plaquitas 🔑</button>
+        <button class="filter-btn" data-filter="marcos-figuras">Marcos y figuras 🖼️</button>
+        <button class="filter-btn" data-filter="accesorios-3d">Paseo y comida 🐾</button>
+      </div>
+
+      <div class="products-grid" id="productsGrid">
+        <!-- Renderizado por Catalogo.js en modo impresion -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal estilo Amazon (Detalle + Hasta 6 relacionados) -->
+  <div class="product-modal" id="productModal" aria-hidden="true">
+    <div class="product-modal-card" id="productModalBody"></div>
+  </div>
+
+  <!-- Drawer del Carrito -->
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3>Tu Pedido 🐾</h3>
+      <button class="close-cart" id="closeCartBtn">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <p class="empty-msg">Aún no agregas productos. ¡Explora las opciones 3D!</p>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total estimado:</span>
+        <strong id="cartTotal">$0.00 MXN</strong>
+      </div>
+      <button class="btn-whatsapp" id="sendWhatsappBtn">
+        Enviar pedido por WhatsApp 💬
+      </button>
+    </div>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Cappy Mascotas — Hecho con cariño para tus mejores amigos.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
