@@ -9,12 +9,12 @@ export const paquetesEspeciales = [
     nombre: "Nuevo Integrante — Esencial",
     etiqueta: "Inicio en casa",
     mascota: "Perro",
-    descripcion: "Combo práctico para recibir a tu mascota con plato de alta existencia, collar, correa y jabón desodorante.",
+    descripcion: "Combo práctico para recibir a tu mascota con todo lo que necesita a un precio especial. Se puede adaptar el tamaño al mismo precio",
     productosIncluidos: [
-      buscar(15), // Platos Dog Chow Cachorros (55 piezas, $25)
-      buscar(4),  // Collar 2 en 1 Hartz A-Pulgas 19g ($140)
-      buscar(32), // Correa de Colores Gruesa ($150)
-      buscar(3)   // Jabón Desodorante In Urus ($45)
+      buscar(14), // Platos Dog Chow Cachorros (55 piezas, $25)
+      buscar(67),  // Cama doble rev mediana
+      buscar(3), // Jabon de baño
+      buscar(44)   // Collar mediano
     ].filter(Boolean),
     descuentoPorcentaje: 7,
     sobreRegalo: false,
@@ -26,13 +26,14 @@ export const paquetesEspeciales = [
     nombre: "Nuevo Integrante — Consentido Plus",
     etiqueta: "Combo Completo",
     mascota: "Perro",
-    descripcion: "Paquete grande con plato de alta existencia, collar, correa, juguete dispensador y limpiador multiusos, con 10% de descuento y 1 sobre de regalo.",
+    descripcion: "Paquete grande para recibirlo como se debe, con 10% de descuento y 1 sobre de regalo.",
     productosIncluidos: [
-      buscar(15), // Platos Dog Chow Cachorros (55 piezas, $25)
-      buscar(6),  // Collar 2 en 1 Hartz Raza Mediana ($140)
-      buscar(32), // Correa de Colores Gruesa ($150)
-      buscar(27), // Juguete Dispensador Premios ($160)
-      buscar(14)  // Spray Limp Multi Animal Planet ($150)
+      buscar(14), // Platos Dog Chow Cachorros (55 piezas, $25)
+      buscar(67),  // Cama doble rev mediana
+      buscar(3), // Jabon de baño
+      buscar(44), // Collar mediano
+      buscar(28),  // Juguete
+      buscar(75) // Correa gruesa tipo 2
     ].filter(Boolean),
     descuentoPorcentaje: 10,
     sobreRegalo: true,
@@ -47,9 +48,9 @@ export const paquetesEspeciales = [
     mascota: "Perro",
     descripcion: "Baño y protección antipulgas: jabón antipulgas en barra, collar antipulgas y spray de aplicación rápida con 7% de descuento.",
     productosIncluidos: [
-      buscar(1),  // Jabón Antipulgas PPT Grisi 100g ($40)
+      buscar(2),  // Jabón Antipulgas PPT Grisi 100g ($40)
       buscar(4),  // Collar 2 en 1 Hartz A-Pulgas 19g ($140)
-      buscar(11)  // Spray Antipulgas Animal Planet 500ml ($80)
+      buscar(10)  // Spray Antipulgas Animal Planet 500ml ($80)
     ].filter(Boolean),
     descuentoPorcentaje: 7,
     sobreRegalo: false,
@@ -61,11 +62,11 @@ export const paquetesEspeciales = [
     nombre: "Desastroso",
     etiqueta: "Anti-Travesuras y Limpieza",
     mascota: "Perro",
-    descripcion: "Dos juguetes resistentes más limpiador multiusos, con 7% de descuento y 1 sobre de regalo.",
+    descripcion: "Un juguete intercambiable, más limpiador multiusos y un recogedor para heces, con 7% de descuento y 1 sobre de regalo.",
     productosIncluidos: [
       buscar(27), // Juguete Dispensador Premios ($160)
-      buscar(31), // Juguete Hueso con Cuerdas ($170)
-      buscar(14)  // Spray Limp Multi Animal Planet 946ml ($150)
+      buscar(61), // Limpiador de bolsa
+      buscar(13)  // Spray Limp Multi Animal Planet 946ml ($150)
     ].filter(Boolean),
     descuentoPorcentaje: 7,
     sobreRegalo: true,
@@ -75,15 +76,15 @@ export const paquetesEspeciales = [
 
   new Paquete({
     id: 105,
-    nombre: "Consentido",
+    nombre: "Exlorador",
     etiqueta: "Paseo y Apapacho",
     mascota: "Perro",
-    descripcion: "Correa gruesa, plato de alta existencia, juguete con aroma y jabón desodorante, con 7% de descuento y 1 sobre de regalo.",
+    descripcion: "Lo ideal para llevarlos de paseo al parque, con 7% de descuento y 1 sobre de regalo.",
     productosIncluidos: [
-      buscar(32), // Correa de Colores Gruesa ($150)
-      buscar(15), // Platos Dog Chow Cachorros (55 piezas, $25)
-      buscar(29), // Juguete Bistec con Aroma ($140)
-      buscar(3)   // Jabón Desodorante In Urus ($45)
+      buscar(75), // Correa gruesa tipo 2
+      buscar(61), // recogedor de heces
+      buscar(44), // Collar
+      buscar(1)   // Jabón antipulgas
     ].filter(Boolean),
     descuentoPorcentaje: 7,
     sobreRegalo: true,
