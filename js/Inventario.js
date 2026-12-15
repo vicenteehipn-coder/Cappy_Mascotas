@@ -877,20 +877,6 @@ const datosInventario = [
     descripcion: "Juguete Aro Triple marca GENERICO, tamaño S - M, color Verde y Azul. Material: Plastico."
   },
   {
-    id: 64,
-    nombre: "Pelota Futbol Para Premios",
-    mascota: "Perro",
-    categoria: "juguetes",
-    tamano: "Mediano · Beige · GENERICO",
-    nota: "Plástico",
-    stock: 1,
-    precio: 30,
-    precioAnterior: null,
-    promoTipo: "",
-    emoji: "⚽",
-    descripcion: "Pelota Futbol Para Premios marca GENERICO, tamaño Mediano, color Beige. Material: Plástico."
-  },
-  {
     id: 65,
     nombre: "Juguete Mordedera de Cuerda",
     mascota: "Perro",
